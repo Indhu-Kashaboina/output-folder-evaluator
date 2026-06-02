@@ -1,0 +1,116 @@
+{
+  "run_id": "run_07e454fa4bf6",
+  "automation_id": "adhoc-7dcdfae2",
+  "automation_name": "Study Planner",
+  "status": "success",
+  "started_at": "2026-05-07T09:25:49+00:00",
+  "finished_at": "2026-05-07T09:26:19+00:00",
+  "duration_ms": 30000,
+  "result": {
+    "answer": "Final study plan generated successfully!",
+    "steps": 1,
+    "success": true,
+    "error": null
+  },
+  "error": null,
+  "output_files": [
+    {
+      "name": "app.py",
+      "path": "app.py",
+      "size_bytes": 306,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "previewable": true
+    },
+    {
+      "name": "app_generation_notes.md",
+      "path": "app_generation_notes.md",
+      "size_bytes": 816,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "csv_insight_report.md",
+      "path": "csv_insight_report.md",
+      "size_bytes": 2567,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "email_drafts.md",
+      "path": "email_drafts.md",
+      "size_bytes": 2016,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "lesson_plan.md",
+      "path": "lesson_plan.md",
+      "size_bytes": 3283,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "my_report.md",
+      "path": "my_report.md",
+      "size_bytes": 2233,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "output_report.md",
+      "path": "output_report.md",
+      "size_bytes": 1376,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "report.md",
+      "path": "report.md",
+      "size_bytes": 2584,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "resume_ranking_report.md",
+      "path": "resume_ranking_report.md",
+      "size_bytes": 1600,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "study_plan.md",
+      "path": "study_plan.md",
+      "size_bytes": 4599,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    }
+  ],
+  "stats": {
+    "duration_ms": 30000,
+    "total_events": 9,
+    "steps": 0,
+    "retries": 0,
+    "errors": 0,
+    "outputs": 10
+  }
+}

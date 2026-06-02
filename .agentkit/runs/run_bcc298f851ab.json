@@ -1,0 +1,98 @@
+{
+  "run_id": "run_bcc298f851ab",
+  "automation_id": "adhoc-6f5e13db",
+  "automation_name": "Output Folder Evaluator",
+  "status": "success",
+  "started_at": "2026-05-08T06:25:47+00:00",
+  "finished_at": "2026-05-08T06:37:52+00:00",
+  "duration_ms": 725000,
+  "result": {
+    "answer": "The file app_generation_notes.md has been evaluated for Readability (/10), Completeness (/10), Usefulness (/10), Formatting Quality (/10), Overall Quality (/10) and a report has been generated.",
+    "steps": 10,
+    "success": true,
+    "error": null
+  },
+  "error": null,
+  "output_files": [
+    {
+      "name": "evaluation_report.md",
+      "path": "evaluation_report.md",
+      "size_bytes": 215,
+      "modified_at": "2026-05-08T12:04:25",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "report.md",
+      "path": "report.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:42:39",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "summary.md",
+      "path": "summary.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:42:22",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "study_plan.md",
+      "path": "study_plan.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:41:44",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "app.py",
+      "path": "app.py",
+      "size_bytes": 306,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "previewable": true
+    },
+    {
+      "name": "app_generation_notes.md",
+      "path": "app_generation_notes.md",
+      "size_bytes": 816,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "csv_insight_report.md",
+      "path": "csv_insight_report.md",
+      "size_bytes": 2567,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "email_drafts.md",
+      "path": "email_drafts.md",
+      "size_bytes": 2016,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    }
+  ],
+  "stats": {
+    "duration_ms": 725000,
+    "total_events": 46,
+    "steps": 9,
+    "retries": 0,
+    "errors": 0,
+    "outputs": 8
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "run_id": "run_112de4aa8e42",
+  "automation_id": "adhoc-87c17b4b",
+  "automation_name": "Output Folder Evaluator",
+  "status": "success",
+  "started_at": "2026-05-08T05:29:26+00:00",
+  "finished_at": "2026-05-08T05:42:06+00:00",
+  "duration_ms": 760000,
+  "result": {
+    "answer": "The analysis of the output folder reveals a comprehensive set of markdown documents detailing various aspects of Agentic AI systems, including lesson plans, project ideas, and student performance analyses. The content is well-structured and informative, showcasing the capabilities of local-first Agentic AI automations in solving practical problems.",
+    "steps": 7,
+    "success": true,
+    "error": null
+  },
+  "error": null,
+  "output_files": [
+    {
+      "name": "report.md",
+      "path": "report.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:42:39",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "summary.md",
+      "path": "summary.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:42:22",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "study_plan.md",
+      "path": "study_plan.md",
+      "size_bytes": 0,
+      "modified_at": "2026-05-08T10:41:44",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "app.py",
+      "path": "app.py",
+      "size_bytes": 306,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "previewable": true
+    },
+    {
+      "name": "app_generation_notes.md",
+      "path": "app_generation_notes.md",
+      "size_bytes": 816,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "csv_insight_report.md",
+      "path": "csv_insight_report.md",
+      "size_bytes": 2567,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "email_drafts.md",
+      "path": "email_drafts.md",
+      "size_bytes": 2016,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "lesson_plan.md",
+      "path": "lesson_plan.md",
+      "size_bytes": 3283,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "my_report.md",
+      "path": "my_report.md",
+      "size_bytes": 2233,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "output_report.md",
+      "path": "output_report.md",
+      "size_bytes": 1376,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    },
+    {
+      "name": "resume_ranking_report.md",
+      "path": "resume_ranking_report.md",
+      "size_bytes": 1600,
+      "modified_at": "2026-05-07T13:11:46",
+      "extension": ".md",
+      "mime_type": "application/octet-stream",
+      "previewable": true
+    }
+  ],
+  "stats": {
+    "duration_ms": 760000,
+    "total_events": 33,
+    "steps": 6,
+    "retries": 0,
+    "errors": 0,
+    "outputs": 11
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "study-planner-copy",
+  "name": "Study Planner Copy",
+  "type": "agent",
+  "model": "tinyllama",
+  "goal": "Create a personalized study plan from class materials, notes, and syllabus. Extract key topics, generate a schedule, and export a study guide.",
+  "task": "Read files from ./input. Summarize them and create ./output/study_plan.md with daily topics, practice tasks, revision checkpoints, important keywords, and a final checklist.",
+  "tools": [
+    "create_markdown_report",
+    "list_files",
+    "read_file",
+    "read_pdf"
+  ],
+  "max_steps": 12,
+  "safe_mode": true,
+  "temperature": 0.2,
+  "base_url": "http://localhost:11434",
+  "steps": [],
+  "created_at": "2026-05-07T09:28:04+00:00",
+  "updated_at": "2026-05-07T09:28:04+00:00",
+  "owner_id": "6ddcf1ec-dfbe-44f1-88d5-8e3032dc39ba"
+}
